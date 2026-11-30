@@ -12,6 +12,42 @@ author_profile: true
 <!-- Manually list your research articles -->
 <div class="archive__item">
   <h2 class="archive__item-title" itemprop="headline">
+    <a href="https://arxiv.org/abs/2602.18870" target="_blank">Federated Measurement of Demographic Disparities from Quantile Sketches</a>
+  </h2>
+
+  <p class="archive__item-authors">
+    Authors: Arthur Charpentier, Agathe Fernandes Machado, Olivier Côté, François Hu
+  </p>
+
+  <p class="archive__item-date">
+    Date: 2026-11-03
+  </p>
+
+  <p class="archive__item-conference">
+    Journal: Transactions on Machine Learning Research (TMLR)
+  </p>
+</div>
+
+<div class="archive__item">
+  <h2 class="archive__item-title" itemprop="headline">
+    <a href="https://ijcai.org/proceedings/2025/1240" target="_blank">Ensuring Reliable and Transparent Algorithmic Fairness through Optimal Transport and Uncertainty Quantification</a>
+  </h2>
+
+  <p class="archive__item-authors">
+    Authors: Agathe Fernandes Machado
+  </p>
+
+  <p class="archive__item-date">
+    Date: 2025-08-21
+  </p>
+
+  <p class="archive__item-conference">
+    Conference: Doctoral Consortium IJCAI 2025
+  </p>
+</div>
+
+<div class="archive__item">
+  <h2 class="archive__item-title" itemprop="headline">
     <a href="https://arxiv.org/abs/2506.13900" target="_blank">Beyond Shapley Values: Cooperative Games for the Interpretation of Machine Learning Models</a>
   </h2>
 
@@ -90,6 +126,48 @@ author_profile: true
 
 <div class="archive__item">
   <h2 class="archive__item-title" itemprop="headline">
+    <a href="https://arxiv.org/abs/2611.14717" target="_blank">Robbing Peter to Pay Paul: Cross-Attribute Externalities of Fairness Interventions</a>
+  </h2>
+
+  <p class="archive__item-authors">
+    Authors: Agathe Fernandes Machado, Charlotte Jamotton, Arthur Charpentier
+  </p>
+
+  <p class="archive__item-date">
+    Date: 2026-11-10
+  </p>
+</div>
+
+<div class="archive__item">
+  <h2 class="archive__item-title" itemprop="headline">
+    <a href="https://arxiv.org/abs/2610.34459" target="_blank">From Explaining to Enabling: Actionable Transparency in Algorithmic Insurance Pricing</a>
+  </h2>
+
+  <p class="archive__item-authors">
+    Authors: Agathe Fernandes Machado, Fei Huang
+  </p>
+
+  <p class="archive__item-date">
+    Date: 2026-05-10
+  </p>
+</div>
+
+<div class="archive__item">
+  <h2 class="archive__item-title" itemprop="headline">
+    <a href="https://arxiv.org/abs/2610.19252" target="_blank">Multi-Sensitive Distributional Fairness: Joint Wasserstein Audits and Shapley Allocation</a>
+  </h2>
+
+  <p class="archive__item-authors">
+    Authors: Arthur Charpentier, Agathe Fernandes Machado, Charlotte Jamotton
+  </p>
+
+  <p class="archive__item-date">
+    Date: 2026-10-13
+  </p>
+</div>
+
+<div class="archive__item">
+  <h2 class="archive__item-title" itemprop="headline">
     <a href="https://arxiv.org/abs/2603.15232" target="_blank">Decomposing Probabilistic Scores: Reliability, Information Loss and Uncertainty</a>
   </h2>
 
@@ -99,20 +177,6 @@ author_profile: true
 
   <p class="archive__item-date">
     Date: 2026-03-16
-  </p>
-</div>
-
-<div class="archive__item">
-  <h2 class="archive__item-title" itemprop="headline">
-    <a href="https://arxiv.org/abs/2602.18870" target="_blank">Federated Measurement of Demographic Disparities from Quantile Sketches</a>
-  </h2>
-
-  <p class="archive__item-authors">
-    Authors: Arthur Charpentier, Agathe Fernandes Machado, Olivier Côté, François Hu
-  </p>
-
-  <p class="archive__item-date">
-    Date: 2026-02-21
   </p>
 </div>
 

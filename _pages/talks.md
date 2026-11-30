@@ -5,6 +5,8 @@ permalink: /talks/
 author_profile: true
 ---
 
+- [Mathematical Advances on Emerging Risks Conference 2026](https://thomaspeyrat.github.io/Merida_2026.github.io/), Facultad de Arquitectura, Universidad Autónoma de Yucatán (Mérida, México), presentation *Enhancing Transparency of Insurance Pricing Models for Policyholders Using Counterfactual Explanation Techniques* — Date: 2026-11
+- [Workshop on Fairness and Discrimination in Insurance](https://event.fourwaves.com/fr/aeda2027), Université Laval (Québec, Canada), presentation *Assessing Counterfactual Fairness of Insurance Pricing via Sequential Transport* — Date: 2026-10
 - UNSW Business School Workshop, UNSW Sydney, Australia, presentation *Enhancing Transparency of Insurance Pricing Models for Policyholders Using Counterfactual Explanation Techniques* — Date: 2026-06
 - Actuarial Studies Workshop, University of Melbourne (Department of Economics), Australia, presentation *EquiPy: A Python Package implementing Sequential Fairness
 with Optimal Transport* — Date: 2026-05
